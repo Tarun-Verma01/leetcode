@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Tarun-Verma01/leetcode/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Tarun-Verma01/leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -54,4 +56,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
