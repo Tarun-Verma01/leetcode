@@ -15,16 +15,19 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        return fun(root);
+        ArrayList<Integer> arr = new ArrayList<>();
+
+        fun(root,arr);
+
+        return arr;
     }
 
-    public List<Integer> fun(TreeNode node)
-    {
-        ArrayList<Integer> arr = new ArrayList<>();
-        if(node==null) return arr;
-        arr.addAll(fun(node.left));
+    public void fun(TreeNode node, List<Integer> arr) {
+        if (node == null) return;
+
+        fun(node.left,arr);
         arr.add(node.val);
-        arr.addAll(fun(node.right));
-        return arr;
+        fun(node.right,arr);
+        return;
     }
 }
