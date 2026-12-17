@@ -37,11 +37,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/Tarun-Verma01/leetcode/tree/master/0263-ugly-number) |
 ## Stack
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 ## Tree
 |  |
 | ------- |
@@ -112,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0142-linked-list-cycle-ii) |
+## String
+|  |
+| ------- |
+| [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 <!---LeetCode Topics End-->
