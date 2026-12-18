@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Tarun-Verma01/leetcode/tree/master/0070-climbing-stairs) |
 | [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/Tarun-Verma01/leetcode/tree/master/0263-ugly-number) |
 ## Stack
@@ -118,4 +119,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Tarun-Verma01/leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Tarun-Verma01/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
