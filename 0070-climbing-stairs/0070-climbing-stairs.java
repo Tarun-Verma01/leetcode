@@ -1,18 +1,19 @@
 class Solution {
     public int climbStairs(int n) {
-        int[] dp = new int[n + 1];
 
-        return solve(n, dp);
-    }
-
-    public int solve(int n, int[] dp) {
         if(n == 1) return 1;
-        if(n == 2) return 2;
 
-        if(dp[n] != 0) return dp[n];
+        int prev2 = 1;
+        int prev1 = 2;
 
-        dp[n] = solve(n-1, dp) + solve(n-2, dp);
+        for(int i = 3; i <= n; i++) {
 
-        return dp[n];
+            int curr = prev1 + prev2;
+
+            prev2 = prev1;
+            prev1 = curr;
+        }
+
+        return prev1;
     }
 }
