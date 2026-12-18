@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/Tarun-Verma01/leetcode/tree/master/0169-majority-element) |
+| [0704-binary-search](https://github.com/Tarun-Verma01/leetcode/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -139,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Tarun-Verma01/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0090-subsets-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Tarun-Verma01/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
