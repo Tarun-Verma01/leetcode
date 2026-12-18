@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/Tarun-Verma01/leetcode/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Tarun-Verma01/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Tarun-Verma01/leetcode/tree/master/0342-power-of-four) |
 ## Stack
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Tarun-Verma01/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0090-subsets-ii) |
+| [0342-power-of-four](https://github.com/Tarun-Verma01/leetcode/tree/master/0342-power-of-four) |
 ## Binary Search
 |  |
 | ------- |
@@ -154,4 +156,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/Tarun-Verma01/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Tarun-Verma01/leetcode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
