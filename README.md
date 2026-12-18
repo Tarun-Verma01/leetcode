@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Tarun-Verma01/leetcode/tree/master/0070-climbing-stairs) |
 | [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/Tarun-Verma01/leetcode/tree/master/0263-ugly-number) |
+| [0326-power-of-three](https://github.com/Tarun-Verma01/leetcode/tree/master/0326-power-of-three) |
 ## Stack
 |  |
 | ------- |
@@ -149,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0495-teemo-attacking](https://github.com/Tarun-Verma01/leetcode/tree/master/0495-teemo-attacking) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/Tarun-Verma01/leetcode/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
