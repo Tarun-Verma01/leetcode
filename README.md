@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Tarun-Verma01/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/Tarun-Verma01/leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Tarun-Verma01/leetcode/tree/master/0189-rotate-array) |
 | [0274-h-index](https://github.com/Tarun-Verma01/leetcode/tree/master/0274-h-index) |
 | [0495-teemo-attacking](https://github.com/Tarun-Verma01/leetcode/tree/master/0495-teemo-attacking) |
 | [0704-binary-search](https://github.com/Tarun-Verma01/leetcode/tree/master/0704-binary-search) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Tarun-Verma01/leetcode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Tarun-Verma01/leetcode/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/Tarun-Verma01/leetcode/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Tarun-Verma01/leetcode/tree/master/0326-power-of-three) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
 | [0142-linked-list-cycle-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0189-rotate-array](https://github.com/Tarun-Verma01/leetcode/tree/master/0189-rotate-array) |
 ## Quicksort
 |  |
 | ------- |
