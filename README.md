@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Tarun-Verma01/leetcode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Tarun-Verma01/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Tarun-Verma01/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Tarun-Verma01/leetcode/tree/master/0090-subsets-ii) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Tarun-Verma01/leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/Tarun-Verma01/leetcode/tree/master/0704-binary-search) |
 ## Simulation
 |  |
